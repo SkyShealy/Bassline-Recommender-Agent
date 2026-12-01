@@ -3,7 +3,7 @@
 A Gemini-powered assistant that recommends bass songs similar to one you name, adjusted for difficulty, technique, genre, or tempo. It picks from a curated 61-song dataset and explains each pick.
 Created for DSA-495 (005).
 
-## Run it
+## Running the Agent
 1. Open the notebook in Google Colab.
 2. Add your Gemini API key to Colab Secrets as `basslinekey`.
 3. Put `basslines.csv` in Google Drive at `MyDrive/bassline_project/` (or change `CSV_PATH`).
